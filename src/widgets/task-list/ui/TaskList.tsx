@@ -4,7 +4,7 @@ import { useState } from "react"; // Hook de React para estado local
 import { Task } from "@/entities/task"; // Tipo de dominio (sugerencia: import type { Task } ... para type-only)
 import { AddTaskForm } from "@/features/add-task"; // Feature que emite la intención de añadir tarea
 
-export function ToList() { // Widget/página que orquesta formulario + lista
+export function TaskList() { // Widget/página que orquesta formulario + lista
   const [tasks, setTasks] = useState<Task[]>([]); // Estado: array tipado de tareas
 
   const addTask = (title: string) => { // Callback recibido por la feature
